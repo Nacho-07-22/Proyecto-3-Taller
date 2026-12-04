@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "raiz": {
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "si": {
+      "tipo": "pregunta",
+      "pregunta": "¿Es de arte?",
+      "si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Es de estudiantes?",
+        "si": {
+          "tipo": "pregunta",
+          "pregunta": "¿Presta libros?",
+          "si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es al aire libre?",
+            "si": {
+              "tipo": "pregunta",
+              "pregunta": "¿Tiene animales?",
+              "si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Muestra películas?",
+                "si": {
+                  "tipo": "respuesta",
+                  "respuesta": "Zoo"
+                },
+                "no": {
+                  "tipo": "pregunta",
+                  "pregunta": "¿Sirve comida?",
+                  "si": {
+                    "tipo": "pregunta",
+                    "pregunta": "¿Cruza ríos?",
+                    "si": {
+                      "tipo": "pregunta",
+                      "pregunta": "¿Vuelan aviones?",
+                      "si": {
+                        "tipo": "pregunta",
+                        "pregunta": "¿Sube trenes?",
+                        "si": {
+                          "tipo": "respuesta",
+                          "respuesta": "Aeropuerto"
+                        },
+                        "no": {
+                          "tipo": "respuesta",
+                          "respuesta": "Estación de metro"
+                        }
+                      },
+                      "no": {
+                        "tipo": "respuesta",
+                        "respuesta": "Puente"
+                      }
+                    },
+                    "no": {
+                      "tipo": "respuesta",
+                      "respuesta": "Cafetería"
+                    }
+                  },
+                  "no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Cine"
+                  }
+                }
+              },
+              "no": {
+                "tipo": "respuesta",
+                "respuesta": "Parque"
+              }
+            },
+            "no": {
+              "tipo": "respuesta",
+              "respuesta": "Biblioteca"
+            }
+          },
+          "no": {
+            "tipo": "respuesta",
+            "respuesta": "Universidad"
+          }
+        },
+        "no": {
+          "tipo": "respuesta",
+          "respuesta": "Museo"
+        }
+      },
+      "no": {
+        "tipo": "respuesta",
+        "respuesta": "perro"
+      }
+    },
+    "no": {
+      "tipo": "respuesta",
+      "respuesta": "computadora"
+    }
+  }
+}

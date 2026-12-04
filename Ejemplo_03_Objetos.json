@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "raiz": {
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "si": {
+      "tipo": "pregunta",
+      "pregunta": "¿Es comestible?",
+      "si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Es de plomo?",
+        "si": {
+          "tipo": "pregunta",
+          "pregunta": "¿Mide?",
+          "si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Martilla?",
+            "si": {
+              "tipo": "respuesta",
+              "respuesta": "Cinta métrica"
+            },
+            "no": {
+              "tipo": "pregunta",
+              "pregunta": "¿Descenrosca?",
+              "si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Agarra?",
+                "si": {
+                  "tipo": "pregunta",
+                  "pregunta": "¿Es de metal?",
+                  "si": {
+                    "tipo": "pregunta",
+                    "pregunta": "¿Es de madera?",
+                    "si": {
+                      "tipo": "respuesta",
+                      "respuesta": "Alicates"
+                    },
+                    "no": {
+                      "tipo": "pregunta",
+                      "pregunta": "¿Es de acero?",
+                      "si": {
+                        "tipo": "pregunta",
+                        "pregunta": "¿Es plana?",
+                        "si": {
+                          "tipo": "respuesta",
+                          "respuesta": "Arandela"
+                        },
+                        "no": {
+                          "tipo": "respuesta",
+                          "respuesta": "Tuerca"
+                        }
+                      },
+                      "no": {
+                        "tipo": "respuesta",
+                        "respuesta": "Sargento"
+                      }
+                    }
+                  },
+                  "no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Tenaza"
+                  }
+                },
+                "no": {
+                  "tipo": "respuesta",
+                  "respuesta": "Destornillador"
+                }
+              },
+              "no": {
+                "tipo": "respuesta",
+                "respuesta": "Martillo"
+              }
+            }
+          },
+          "no": {
+            "tipo": "respuesta",
+            "respuesta": "Lápiz"
+          }
+        },
+        "no": {
+          "tipo": "respuesta",
+          "respuesta": "Manzana"
+        }
+      },
+      "no": {
+        "tipo": "respuesta",
+        "respuesta": "perro"
+      }
+    },
+    "no": {
+      "tipo": "respuesta",
+      "respuesta": "computadora"
+    }
+  }
+}

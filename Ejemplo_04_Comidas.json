@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "raiz": {
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "si": {
+      "tipo": "pregunta",
+      "pregunta": "¿Es de tortilla?",
+      "si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Tiene queso?",
+        "si": {
+          "tipo": "pregunta",
+          "pregunta": "¿Es frío?",
+          "si": {
+            "tipo": "respuesta",
+            "respuesta": "Pizza"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es de maíz?",
+            "si": {
+              "tipo": "pregunta",
+              "pregunta": "¿Tiene relleno?",
+              "si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Son huevos?",
+                "si": {
+                  "tipo": "pregunta",
+                  "pregunta": "¿Tiene pan?",
+                  "si": {
+                    "tipo": "pregunta",
+                    "pregunta": "¿Es por la mañana?",
+                    "si": {
+                      "tipo": "pregunta",
+                      "pregunta": "¿Es líquida?",
+                      "si": {
+                        "tipo": "respuesta",
+                        "respuesta": "Café"
+                      },
+                      "no": {
+                        "tipo": "pregunta",
+                        "pregunta": "¿Tiene lechuga?",
+                        "si": {
+                          "tipo": "respuesta",
+                          "respuesta": "Ensalada"
+                        },
+                        "no": {
+                          "tipo": "respuesta",
+                          "respuesta": "Sopa"
+                        }
+                      }
+                    },
+                    "no": {
+                      "tipo": "respuesta",
+                      "respuesta": "Sándwich"
+                    }
+                  },
+                  "no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Panqueques"
+                  }
+                },
+                "no": {
+                  "tipo": "respuesta",
+                  "respuesta": "Empanadas"
+                }
+              },
+              "no": {
+                "tipo": "respuesta",
+                "respuesta": "Arepas"
+              }
+            },
+            "no": {
+              "tipo": "respuesta",
+              "respuesta": "Helado"
+            }
+          }
+        },
+        "no": {
+          "tipo": "respuesta",
+          "respuesta": "Tacos"
+        }
+      },
+      "no": {
+        "tipo": "respuesta",
+        "respuesta": "perro"
+      }
+    },
+    "no": {
+      "tipo": "respuesta",
+      "respuesta": "computadora"
+    }
+  }
+}

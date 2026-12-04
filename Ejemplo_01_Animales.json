@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "raiz": {
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "si": {
+      "tipo": "pregunta",
+      "pregunta": "¿Mamífero?",
+      "si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Tiene rayas?",
+        "si": {
+          "tipo": "respuesta",
+          "respuesta": "Gato"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "pregunta": "¿Puede volar?",
+          "si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Vive en el mar?",
+            "si": {
+              "tipo": "pregunta",
+              "pregunta": "¿Vive en el agua?",
+              "si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Salta?",
+                "si": {
+                  "tipo": "respuesta",
+                  "respuesta": "Tortuga"
+                },
+                "no": {
+                  "tipo": "pregunta",
+                  "pregunta": "¿Tiene pico?",
+                  "si": {
+                    "tipo": "pregunta",
+                    "pregunta": "¿Mamífero grande?",
+                    "si": {
+                      "tipo": "pregunta",
+                      "pregunta": "¿Es un felino?",
+                      "si": {
+                        "tipo": "pregunta",
+                        "pregunta": "¿Vuela?",
+                        "si": {
+                          "tipo": "respuesta",
+                          "respuesta": "Guepardo"
+                        },
+                        "no": {
+                          "tipo": "respuesta",
+                          "respuesta": "Mariposa"
+                        }
+                      },
+                      "no": {
+                        "tipo": "respuesta",
+                        "respuesta": "Oso"
+                      }
+                    },
+                    "no": {
+                      "tipo": "respuesta",
+                      "respuesta": "Pájaro"
+                    }
+                  },
+                  "no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Rana"
+                  }
+                }
+              },
+              "no": {
+                "tipo": "respuesta",
+                "respuesta": "Ballena"
+              }
+            },
+            "no": {
+              "tipo": "respuesta",
+              "respuesta": "Águila"
+            }
+          },
+          "no": {
+            "tipo": "respuesta",
+            "respuesta": "Tigre"
+          }
+        }
+      },
+      "no": {
+        "tipo": "respuesta",
+        "respuesta": "perro"
+      }
+    },
+    "no": {
+      "tipo": "respuesta",
+      "respuesta": "computadora"
+    }
+  }
+}

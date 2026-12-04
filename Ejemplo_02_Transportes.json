@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "raiz": {
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "si": {
+      "tipo": "pregunta",
+      "pregunta": "¿Es un coche?",
+      "si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Tiene raíles?",
+        "si": {
+          "tipo": "pregunta",
+          "pregunta": "¿Puede volar?",
+          "si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es humano?",
+            "si": {
+              "tipo": "respuesta",
+              "respuesta": "Avión"
+            },
+            "no": {
+              "tipo": "pregunta",
+              "pregunta": "¿Es una moto?",
+              "si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Es grande?",
+                "si": {
+                  "tipo": "pregunta",
+                  "pregunta": "¿Es pequeño?",
+                  "si": {
+                    "tipo": "pregunta",
+                    "pregunta": "¿Sirve para el agua?",
+                    "si": {
+                      "tipo": "respuesta",
+                      "respuesta": "Furgoneta"
+                    },
+                    "no": {
+                      "tipo": "pregunta",
+                      "pregunta": "¿Es de pasajeros?",
+                      "si": {
+                        "tipo": "pregunta",
+                        "pregunta": "¿Trabaja en campo?",
+                        "si": {
+                          "tipo": "respuesta",
+                          "respuesta": "Sedán"
+                        },
+                        "no": {
+                          "tipo": "respuesta",
+                          "respuesta": "Tractor"
+                        }
+                      },
+                      "no": {
+                        "tipo": "respuesta",
+                        "respuesta": "Lancha"
+                      }
+                    }
+                  },
+                  "no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Camion"
+                  }
+                },
+                "no": {
+                  "tipo": "respuesta",
+                  "respuesta": "Motocicleta"
+                }
+              },
+              "no": {
+                "tipo": "respuesta",
+                "respuesta": "Bicicleta"
+              }
+            }
+          },
+          "no": {
+            "tipo": "respuesta",
+            "respuesta": "Tren"
+          }
+        },
+        "no": {
+          "tipo": "respuesta",
+          "respuesta": "Automóvil"
+        }
+      },
+      "no": {
+        "tipo": "respuesta",
+        "respuesta": "perro"
+      }
+    },
+    "no": {
+      "tipo": "respuesta",
+      "respuesta": "computadora"
+    }
+  }
+}
